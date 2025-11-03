@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<head>
+  <title>PlanBelfast Forum</title>
+  <link rel="stylesheet" href="../css/forum.css"/>
+
+</head>
+<body>
+    <header>
+        <header class="top-bar">
+          <h1 class="site-title">PlanBelfast</h1>
+            <div class="profile-icon">
+              <img src="../images/pfp.jpeg" alt="Profile" />
+            </div>
+          </div>
+        </div>
+    </header>
+      
+  <main>
+    <nav class="categories">
+        <a href="#">General Travel</a>
+        <a href="#">Budgeting Tips</a>
+        <a href="#">Food & Drink</a>
+        <a href="#">Attractions</a>
+        <a href="#">Accommodation</a>
+      </nav>
+    
+      <div class="search-bar">
+        <input type="text" placeholder="Search..." id="searchBar"/>
+        <button id="searchBtn">Search</button>
+      </div>
+
+    <section id="posts">
+      <h2>Top/Recent Posts</h2>
+      <div class="post">
+        <h3>Best Cheap Eats in Belfast</h3>
+        <p>Anyone know cheap local food spots?</p>
+        <button>Reply</button>
+        <button>Bookmark</button>
+      </div>
+      <div class="post">
+        <h3>Best Cafes for Studying</h3>
+        <p>Please recommend some cozy cafes with free wifi!</p>
+        <button>Reply</button>
+        <button>Bookmark</button>
+      </div>
+    </section>
+
+    <button id="newPostBtn">New Post +</button>
+  </main>
+
+  <div id="postPopup" class="modal hidden">
+    <div class="modal-content">
+    <input type="text" id="postTitle" placeholder="Post title (e.g. Best Cheap Eats in Belfast)" />
+      <textarea placeholder="Start typing..."></textarea>
+      <div class="post-tools">
+        <button>Add Attachment</button>
+        <button>Emojis</button>
+        <button>GIF</button>
+        
+        <button id="savedPlacesBtn">Saved Places</button>
+        <div id="savedPlacesPopup" class="modal hidden">
+          <div class="modal-content">
+            <h3>Select a Saved Place</h3>
+            <ul id="savedPlacesList">
+              <li class="saved-place">Harlem Cafe</li>
+              <li class="saved-place">Established Coffee</li>
+              <li class="saved-place">the pocket</li>           
+            </ul>
+            <button id="closeSavedPlaces">Close</button>
+          </div>
+        </div>
+      </div>
+      <button id="submitPost">Post</button>
+      <button id="closeModal">Close</button>
+
+    </div>
+  </div>
+
+  <script src="../scripts/forum.js"></script>
+
+</body>
+</html>
